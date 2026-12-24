@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="メイサと遊ぶ、3種類のラブラブパズルゲーム。">
+  <title>メイサのラブラブパズルゲーム</title>
+  <link rel="icon" href="favicon.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="meisa.css">
+  <script src="meisa.js" defer></script>
+</head>
+<body>
+  <div id="bg"><b></b><b></b><b></b><s></s></div>
+  <main>
+    <section id="home">
+      <h1>メイサのラブラブパズルゲーム</h1>
+      <div class="duo">
+        <img id="a" alt="Meisaの通常衣装">
+        <img id="b" alt="Meisaのクリスマス衣装">
+      </div>
+      <div class="menu">
+        <button data-g="0">スノーブロック(落ちもの)</button>
+        <button data-g="1">オーナメントマッチ(3つ消し)</button>
+        <button data-g="2">スターマージ(数字合体)</button>
+        <a href="character.html">キャラクター紹介</a>
+        <button id="set">設定</button>
+      </div>
+    </section>
+    <section id="play" hidden>
+      <div class="bar">
+        <button id="back">戻る</button>
+        <div>
+          <div>得点 <b id="sc">0</b></div>
+          <small>最高 <span id="hi">0</span></small>
+        </div>
+        <button id="set2">設定</button>
+      </div>
+      <div class="pal"><img id="face" alt="Meisa"><div id="say"></div></div>
+      <div id="board"></div>
+      <div id="ctl"></div>
+    </section>
+    <button id="sp">スペシャル</button>
+    <button id="mode"></button>
+    <button id="audio-start" type="button" hidden>タップしてBGMを再生</button>
+  </main>
+  <div class="ov" id="cfg" hidden>
+    <h1>設定</h1>
+    <label>BGM<input type="range" id="bgm" max="100"></label>
+    <label>効果音<input type="range" id="se" max="100"></label>
+    <label>相棒<select id="who"><option value="0">黒衣</option><option value="1">サンタ</option></select></label>
+    <label>雪・紙吹雪と動き<input type="checkbox" id="mo"></label>
+    <button id="wipe">最高得点を消す</button>
+    <button id="close">閉じる</button>
+  </div>
+  <div class="ov" id="end" hidden>
+    <h1>ゲーム終了</h1>
+    <p id="res"></p>
+    <button id="again">もう一度遊ぶ</button>
+    <button id="quit">メニューに戻る</button>
+  </div>
+  <canvas id="fx"></canvas>
+  <div id="xm" aria-live="polite"></div>
+</body>
+</html>
